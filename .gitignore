@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+.env
+.streamlit/secrets.toml
+temp_dataset/
+*.zip
+venv/
+__pycache__/
+*.db
+.env
+dataset/*.csv
